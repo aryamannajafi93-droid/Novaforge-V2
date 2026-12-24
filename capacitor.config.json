@@ -1,0 +1,6 @@
+{
+  "appId": "app.novaforge.mobile",
+  "appName": "Novaforge",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
